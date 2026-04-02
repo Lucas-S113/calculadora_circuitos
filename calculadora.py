@@ -1,6 +1,6 @@
 import sys
 
-# ==========================================
+
 # MODO 1: CÓDIGO DE CORES DE RESISTORES
 # ==========================================
 def modo_1_cores():
@@ -48,7 +48,7 @@ def modo_1_cores():
         except KeyError as e:
             print(f"Erro: Cor {e} não reconhecida ou não aplicável para esta faixa. Tente novamente.")
 
-# ==========================================
+
 # MODO 2: 1ª LEI DE OHM (R = V / I)
 # ==========================================
 def modo_2_ohm1():
@@ -74,7 +74,7 @@ def modo_2_ohm1():
         except ValueError:
             print("Entrada inválida. Digite apenas números.")
 
-# ==========================================
+
 # MODO 3: CIRCUITOS EM SÉRIE E PARALELO
 # ==========================================
 def modo_3_serie_paralelo():
@@ -126,7 +126,7 @@ def modo_3_serie_paralelo():
         except ValueError:
             print("Entrada inválida. Digite apenas números.")
 
-# ==========================================
+
 # MODO 4: 2ª LEI DE OHM (R = ρ * L / A)
 # ==========================================
 def modo_4_ohm2():
@@ -175,7 +175,7 @@ def modo_4_ohm2():
         except ValueError:
             print("Entrada inválida. Digite apenas números.")
 
-# ==========================================
+
 # MENU PRINCIPAL
 # ==========================================
 def menu_principal():
